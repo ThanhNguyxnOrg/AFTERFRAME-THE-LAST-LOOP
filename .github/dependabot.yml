@@ -13,3 +13,8 @@ updates:
     commit-message:
       prefix: chore
       include: scope
+  - package-ecosystem: bun
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 1
